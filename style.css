@@ -1,0 +1,222 @@
+/* About Background */
+.about-hero {
+    background-image: linear-gradient(
+        rgba(0,0,0,0.4),
+        rgba(0,0,0,0.4)
+    ), url("assets/background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 350px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.about-overlay {
+    color: white;
+}
+
+/* About Information */
+.about-info {
+    text-align: center;
+    padding: 30px 8%;
+    line-height: 1.8;
+}
+
+/* Gallery */
+.about-gallery {
+    padding: 30px 5%;
+    text-align: center;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-item {
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* Home Page Center Alignment */
+
+.home-page {
+    text-align: center;
+}
+
+.home-page header {
+    text-align: center;
+}
+
+.home-page nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.home-page .hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: auto;
+    padding: 15px 20px;
+    margin-bottom: 0;
+    gap: 10px;
+}
+
+.home-page .hero h2,
+.home-page .hero p {
+    text-align: center;
+}
+
+.home-page .hero a,
+.home-page .hero button {
+    margin: 10px auto;
+}
+
+.home-page .destination-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-items: center;
+}
+
+.home-page .destination-container img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+@media (max-width: 600px) {
+    .home-page .destination-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* Contact Page */
+
+.contact-page {
+    text-align: center;
+}
+
+.contact-page header {
+    text-align: center;
+}
+
+.contact-page nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.contact-hero {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 30px 8%;
+}
+
+.contact-info {
+    flex: 1;
+    text-align: left;
+}
+
+.contact-form {
+    flex: 1;
+    text-align: center;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.contact-form label {
+    text-align: left;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.contact-form button {
+    padding: 12px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+}
+body {
+    background-image: url("assets/website-bg.jpeg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+#destinations {
+    scroll-margin-top: 20px;
+}
+#destinationCarousel {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+#destinationCarousel img {
+    width: 180%;
+    height: 400px;
+    object-fit: cover;
+}
